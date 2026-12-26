@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T00:06:46.504Z",
+  "updatedAt": "2026-12-26T06:00:40.076Z",
   "items": [
     {
       "title": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027 - Agência Brasil",
@@ -184,6 +184,13 @@
       "category": "Economia"
     },
     {
+      "title": "Salário mínimo em 2027: Lula assina decreto que fixa o valor em R$ 1.743. Entenda - InvestNews",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NWUJKX2lKSHpvSGowam9icVlld3RqVEUyZ2pxSE5nQXNjTVI3Y1RMcDFwVlEtM0RiZE82LUlZYjdDb0xSRnpRTHZlR29HS0otMm8yLVh1WWtUZXZlV2NCV1ZnTm1weG9CYm4zR2hCVThtSDNfZWpERFZOZ29VTFnSAYQBQVVfeXFMTnJrVmhSWDNCMFFlX3c3TGZER0ltVnYxX2FjWENRZFlyTXFJZVJ4QTkwU2Foa2FCM0dmRHZESW5vTHk2MEhneDlERk84RkpvbTRJSWZTZV83aDRvcDBxb051MkZyeUc0TE1hWGhhS1lSUDFCWUlSaDVhWjQtR0FoODB1UHBM?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 14:41:26 GMT",
+      "source": "InvestNews",
+      "category": "Investimentos"
+    },
+    {
       "title": "Como a falta de mão de obra nas lavouras do Brasil está encarecendo os alimentos no exterior - InvestNews",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNnVqNUx6NmNoWjYzdFNaVFE2UFhQNndDWjNPdHdJdmdiN09IMUVNV056UmlPVC13cmJnODl6c2N1OS14UXlxNkliMHJoci1yaDJYdlRxN3BGckpzdzB1M3dIR2h5NkRWVWlaSm16LVhvMmdWLWtyTVlVS1A4ZDNyUG0tS01mYm9ZZzhkaUh3cHF0Z1N2LURRV3pocGl6VUJfbE5wWmRfUmtNM2VuOW95Q0Iza3Z3Y3Vic1lvUmUwVkE3RTN5MkJTTHZPdWpWSXVPTTBPTzB4ZlBpdmvSAeABQVVfeXFMUFFTSmVqV1BFTi1aWXZOUE02THM0NG9MOEtleHpiOFkzSjdqYzZ6M3pJTmZ2RElZbXpFRllVdGRDSnhmYjlpN0NOZUdpRm41UEdpbU5LM3RnVHp6blVaSkZCVDNkZjZRdFhQUVA4ZGI4bmlJbjZWNGdYeW80V1puTjNKM0tUVlZyN2xJenZZUUNJZHhGX2xmZWwwMURiWXllM25UdlV5SnBoT1JUY2tJSlBfRTRlLTF6WEwxcVdiX0xMMW04ckh3OTdVeE9qM3lxeWlYclZzNEthanZkV1Z4Tnk?oc=5",
       "pubDate": "Thu, 24 Dec 2026 14:35:17 GMT",
@@ -212,13 +219,6 @@
       "category": "Investimentos"
     },
     {
-      "title": "Europa: bolsas fecham em alta em sessão de baixa liquidez na véspera de Natal - InfoMoney",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYnJ5c0hfOWF6SUMzckhUTUVETlpRVWFLYm1ZcGNEaTdqY0JnWnRRNnVaekd2X0dGNmQ4MnBlR0lnUFJtSTVNNWpNV2ItSFVram5xSWJGcWh6bG5wS2kyWWF1aHJNMnRmUy1nay1GVEI4UURFNHB3T19JVFZmWUkybU96UVZ4alpVcl9fbW9NbG5KbEpoVzFrVEptbk9rajFRaGFjSGhUVlNiZERsNVFRdGcyR0RDQdIBuwFBVV95cUxNeXJPR1pfanpzZGxCeWNRTGFTNmZpdkZFRDIyMVFYenczd0tiYzBZbUg4NzdiYUgwMXdDUDQxUldZSlY2VGJYODB4NnVqNS1Fb29qdERSWkllajFQMHZUTHUxMDdueHpNUHJmVG9iMHQtRE1XR1R2VWZERE9YVW9qMm9DUHJfY21SX3dLU0xVdmc2RDBhLUpwSk5YV0tHQ0RZY05NQlVVRmlIN3E5MkZ3TjYzQWdCQnBjTC04?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 13:49:29 GMT",
-      "source": "InfoMoney",
-      "category": "Mercado"
-    },
-    {
       "title": "Petrobras: plataforma P-79 atinge 180 mil bpd e antecipa topo de produção em 2 meses - InfoMoney",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS2I3a3JGY0NJQ2w3RG1QaU9FbEtGbkZxcTdCUk85QjE0bmF1VGlFTlE5RGhuSlVpVjdZcXVoWnpIM2UxOEY5Tmtmdm8yOE5DVDlQcjNXT3o5bDEwQzRzLWIxUFFWN1dVX0l4eUgxcEppZXJ4V2lIRHF0TV84TmJnS3BmbUxNWU1vaGFhZnhvQXYtbnEwMFpVLVdhWkV0R0hJYXFsc2VrSGo3M1p1WTZ5RmE1QWdTaDFXRzBHUU4wMNIBxAFBVV95cUxQb3QzbGNfX1daS1FIcGYxRXNLNEMxSzF3dXlwTnZXb01EcDU0TVZvNFY1YW02VnluX2dmU2JLRlJDVDVfNVlIVDlBN0NLaWNZdzhSdnA2MVc4Ym51dnpYTXBlOWQ5RGI0ckVOMmhWRHQtMldQU2xWdDMzRVBkT2JwcUlicnIxMEpYVHY5bUhWRTRiWG1NejN1c0ZOUWZQMWw4am8zZ0U4d2RVTDQ1c0Z5R0JLOEY4MVhzeGhOd1ptXy1kSnNI?oc=5",
       "pubDate": "Thu, 24 Dec 2026 13:32:48 GMT",
@@ -231,13 +231,6 @@
       "pubDate": "Thu, 24 Dec 2026 13:17:07 GMT",
       "source": "Exame Invest",
       "category": "Investimentos"
-    },
-    {
-      "title": "BoJ: avanço da IA será decisivo para definir momento e ritmo da política monetária - InfoMoney",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVlBQbWtIU3VlRTE5SzBoZkRhWTZpMGpsZjE1TGxsbGlHX1Q2SW1SeXM3d3hVOGlSY2dyOFpnMHdGQV9PS29KZm5ZNnVIUFJQN2tYdnJUMVU1UWoyUkpoTlY3SFNjV2hDUkZRWWFhV21YNl9KREo2R2s0bW4zdDE5RWJDSF85RkthLXdpT2k2WWZLcHVFV3NYbmxJNldXdU5wWEhYVlZLeUItdkJGMTUyVG5DdTdxTUJsYTkwRtIBwgFBVV95cUxPVGFpeFMzRzJGYXFNWWpRUGFwTFBxRlZyMW9OQUljQzVvYnB5SlV0Ul9zdE5XOTNzMmd3bHVMYmFleDJzQWpsZnZEc3ZCcloweXdEVjJGVjNxQnNXNUpHU2lQX0xLSHJZOEEtTmZtY05POTd5bVk0UWFjY1oxQm1BOUl1YlE1aURsTGRJNEtYX29PdVgwNHBoMTRmdzZQOWRUUFFyQTVCOHJJS055WGwzZWxzWEhrOVNUOFRHSm9GTmtkQQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 12:29:48 GMT",
-      "source": "InfoMoney",
-      "category": "Mercado"
     },
     {
       "title": "S&P 500 caminha para 2ª semana seguida de ganhos com recuperação de ações de IA - InfoMoney",
@@ -394,13 +387,6 @@
       "category": "Mercado"
     },
     {
-      "title": "Trabuco confirma Felipe Salto, Samuel Pessôa e Laura Carvalho na equipe da Fazenda - InfoMoney",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeVNmY3JrSW9qYTZQZ3B0akhqcGU1M3E4NlB4N0NnTjBjdnBCLTJRUkVSbFhhQkk5LXF5cUFVOXRPeXB1TEl4SU1ZcHBOSm5xeE81RXlJcmQ3MUljaFdrOGZJVzNKV0ladXJIQkdqVzFfZmRhWk5kZFR6X1Q5cHlNck5wLXd3b1dXWDFYdTBITzdvS3FwOExXekk4ZC04YlowaDFRVlc3MHhKdDR3dTJnbWFPdXNSeUZjYUpUatIBwgFBVV95cUxPVGNRcjZIMWdRWFpaVEtZLTFfVGlPaUF1eVVJemJuTGRfWEdYWEwtbklvbVp5X3B0bENXNGFwb0xzSnJ4QV9QeUFVQlpHMC1RVVM3ZXBURnhIaVI4WEdLRnprX3V3dWdNbTJfZHB5ZXdKQV9Ba1RtNVRWN3IwcFdpZVhidzFJckxNaGFmNHpDNzBndzkzZG1ULXlwN29TeUsyZTBneU4zWFprNGZiVFpMUXE2SGozNkZfdGZUTFl3WXp5QQ?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 16:20:50 GMT",
-      "source": "InfoMoney",
-      "category": "Mercado"
-    },
-    {
       "title": "UBS vê cenário difícil para Bolsa brasileira em 2027 e prefere ativos globais - InfoMoney",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRjBtTEg3X1VxdHlpdGoxaHJwYVEySVhSUnc5YXE4RlNaUHp2ZWhUU0ZPdUZPUmlHQnNPVTVCR2dZbW4yTHgtOHpkQjhlVDAydXpRVmthMDlnaDNab2NpV3Fzc3dRVDdaQU9ibDNXay1hWHJoMTZTQ0RmRS15bktfLTNwRFB1V0tTSlJrck5jMmtBQWxvU2R3Q0Y4M0x1eDNqTzhkMzdpS3VEcHpZcVR6WnFmOTBpZ3fSAbwBQVVfeXFMUFVVSUw4WWFIQVBTdkRlb0QwbjlUWXhyQndEVTgxSTNyREpIYWZEM2NZV3BKUUxfUlA1Q25neVJOajdCN0hhT281QWh5QVEtUjNualhCNWFCY0dIQWxVLUhqeUgwZmFITFdPMkdHS2pGQU0tOHBGd0YxRFV6UnBCVHFNUmMzRUhHNVZNaEdLRkozTzdBb2VVWjFiZ2NFUGJyQ3FPdm42WjM1RW84X3hZaEVIOEpYaDVhbkt3YzI?oc=5",
       "pubDate": "Wed, 23 Dec 2026 16:15:00 GMT",
@@ -420,6 +406,20 @@
       "pubDate": "Wed, 23 Dec 2026 15:55:21 GMT",
       "source": "InfoMoney",
       "category": "Mercado"
+    },
+    {
+      "title": "Carl Icahn perde US$ 25 bilhões, acumula dívidas e se prepara para uma batalha - InvestNews",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaGVsekczZTdfMEJQQWIwSVZ2ZXcxUXJEWExaM0xwNlJURGVMLUQza20zOW5XYVNlTTBuUXBGZlg4cnRhQXVXWm52cERHcGZ6ZU5IVFRhTUliaHNtX2RPUVB4NHZ0Q3c0UE0yMlhuUW0tMGV5Z0FySUF3b0NUZlByUkdkZGFKZHBic0Rvd2dod1l1NkQ0aGVrUDlCYXVaMEFPOGpBRW1FdzlfUGRlX0pmbWl30gG3AUFVX3lxTE9oRUpRWGUtX0RpQlVKYXhqQ1Z1UkVTYTRWeDJaMGlmNFB5T3pUbU5VbDRheG43R2ktVkh3XzNRc1Q2S01yam1sUGlFVWFyU2ozY2VOSS1ITGdqMVlsY2dlU2lEQnpvVlhmWkgwTkxSakpVUHdFTVd4NGd4aEVfMlFlTUtXa1N5OXJxYkJneHhta2RXazViNmNhUFFjSUFqR1hhS3poa1JOY1JFMUlUUTc4NVVieHpaOA?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 15:16:00 GMT",
+      "source": "InvestNews",
+      "category": "Investimentos"
+    },
+    {
+      "title": "Petróleo pode cair em 2027 — mas isso não significa combustível mais barato - Exame",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYVZrWXA3aVFhb0FDZFlMUW01R2ZMSTFDRmY2QXYxVVd0Sl9pSUlXRzNuTDlSWXlHQnVuZVc5MTlaNFc5Q0RkZ2hobUYtVmVIZHFaOHI5dVZ1aS1iNUMtdXlqekVwMGh1OFpwSGhNN2o5dUZHcE03UC1QY0JTdzUtVEZVOUJ6R05LRXJKOVpNUVN4YXlWTWxjVHlORTF0NUlnSTFrT21pb2M4LUFC?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 14:50:04 GMT",
+      "source": "Exame Invest",
+      "category": "Investimentos"
     }
   ]
 }
