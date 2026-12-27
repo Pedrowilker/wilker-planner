@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-27T08:55:02.416Z",
+  "updatedAt": "2026-12-27T16:16:51.319Z",
   "items": [
+    {
+      "title": "Pesquisar - Agência de Notícias - IBGE",
+      "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPTEZUU3VkZS01c1ctSEFzOE5uZC16ZnMxTG5GVi1UdVhQWjhBWGV5TlRqLUVOS0ZEQks3U1QwQVFpdkMwWFFDRENWN3RjVVNvMGMzQWswLTFQXzFoUmN5MTFEODFxLUxLMEJreHVtU01rOVRZTEpKckZoZm9zSFVxX1VmUmNRalNDQ1JiVTNMSmZWUzE0aEdJSFBuWGh1Z0VqSXNqR1luWERiWm5wMzZ6X0lsM2Zac2tWZHplaWg2T0hCcUpuLU1hRV84WGQ3Y1BIVnh5LThfLWN4TDdsLU9WLTlOSWxmY1dtNE9hQTA5UjNJdHRTM2NlUU14aWVBb0NTRmtYTmprSVlsMENPWUNpVXhSN2tsc256LVZlNk54OFlwbnJlZ0dmX1RnMGh6ZGNTemVHcE1SSTg1YXZ0UXlUMmRONjAyVzhGZ3pfUGZ2TnFtWDhnalE?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 12:52:21 GMT",
+      "source": "IBGE",
+      "category": "Indicadores"
+    },
+    {
+      "title": "Planejamento Estratégico - www.gov.br",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOLUx0bGp2WXUzaTkxS3RCWVFEOHpfYTdkU0l3YzVwQlRySnlBYi0xbzJYa0FwNXRBUVdEZUkybHVVeHFTbEhpOUtNajVvaDBRMnJvcG94SEdOeVJEUVBSak9IakZsOHNDQl8wa09iZUFaNHNSYkZERE5vZjlNRDBTbmJvQ2Y3OFc5NXF2a3BuRHJuanZjXzl5LVVsMFNPT3NYUFpEaGJGdEp2N1NfbHo3a0VuUHFTaGsxNC1maF9qOElVa3BYWFZRRmxFMzlfeVZYXzJab2xES0Ewdk9iT2RaNkNpUHRfTGh6LTVR?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 11:13:53 GMT",
+      "source": "CVM — Investidor",
+      "category": "Regulação"
+    },
+    {
+      "title": "Estoque de milho apresenta maior alta no primeiro semestre de 2017 - Agência de Notícias - IBGE",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeTM1Nk9rZk5JcGRNak92ZnVsWFE5ZENETFo3YjF4NlMwUkpKNGF3WVBRRlJIbV9RWWxubU5zMURrZUNpd3M0XzFzQ3VZWlpKLV9PZ1NlcjNtQVFUelB2RFVGRVZOTjJiT0xhcGpjWDZjOFhIeDNTTjFFQ0ZBby10OE5B?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 00:53:39 GMT",
+      "source": "IBGE",
+      "category": "Indicadores"
+    },
+    {
+      "title": "Quanto renderam R$ 10 mil investidos no Itaú (ITUB4) em janeiro de 2026? - InfoMoney",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQT0ZhYUEybnNBcG1vTlB6ZXVTSmg1TjFZNWRPQlc5bkNtVjk3X2owV1FhT09JQ004ZXZCZEJpd2RTSlNrNkEzRGxkblBxVE93X1JVbXZKdkFTRlR5a2MxRGZfWEUxblhXdWJDbGZ0YU5OdzFTOHVGbTl5UVFpaGZ2M29jcjN2eFVMaFRHLUktRmpTOGZsbTNmLW5wWlNGTnFBZ19aSFItSHA2aU3SAbABQVVfeXFMT3gzVzRsS21MTUpjVHh0aDZFZ2FOaHRWNUluOTZJNEU0SllRUU10MTZ5ZHhma2htdXpSVFdwbm5neGFpUU1rVmM0VWpWT25TU2RYS3VJbmNkZjNEZzhNVldDbURoc3lWbnUtWFVsMjl5am9GNy1OVkp0LUNkb091UldfN3pEeGxhR1RvTFlETmdselhRQmhZWDFUYjk1WFpzZlYwb3RjbmVHNmduSERndEE?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 18:00:00 GMT",
+      "source": "InfoMoney",
+      "category": "Mercado"
+    },
     {
       "title": "Mega da Virada: prêmio de R$ 1 bilhão pode colocar vencedor entre os mais ricos do Brasil - Exame",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQkU5SVpYWnRvVm5mRllzbVRIYkdBb0kwZVVJWGliTVZvZmdhbHo0NUVyQWU5R0pzRVBpaHM4d29Sd0N4NklMeS0ycTJUekY4VnBLQnJ3WFdXU3hUUjlwQ2lBUDlzM1NQWUhXUG41MG5leGRKczRDb1puTXpkMHIzVG5yeWwzSWJNalI2Mjhjdk8?oc=5",
@@ -14,13 +42,6 @@
       "pubDate": "Sat, 26 Dec 2026 11:03:59 GMT",
       "source": "Exame Invest",
       "category": "Investimentos"
-    },
-    {
-      "title": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027 - Agência Brasil",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQ2VDT283NWNUbnF1RWVPVk1sMDdSbGFoaTFkNnBXOV84QXhVN1JSMmtiNTZKTjM5VWt6TEx5cDEybVdsY1BnRnhzZS1BTWNWOThfRHE4SHlNbHVjVkFNQVh0bW85OE9TMWV3Qzl3Y3ZuaENoeG1hNnNQMWNkbVhJa0djcDNkQ3hfMVNyQzl6ZVRoc3VrUU5ONGFJWWxGZVQ0Q2RUNmlnMGFFOENDYXhET3pEcjhDSEdmZHRQdGZwVjZXR2NG?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 20:05:00 GMT",
-      "source": "Agência Brasil — Economia",
-      "category": "Economia"
     },
     {
       "title": "RELATÓRIO DE COMUNICAÇÃO DE ENGAJAMENTO (COE) - www.gov.br",
@@ -65,13 +86,6 @@
       "category": "Investimentos"
     },
     {
-      "title": "Saiba regras para trocar e devolver compras de Natal em lojas - Agência Brasil",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdzFGUl9FaF84VUVEVVNPREFEazhWamlmbXdVTEpUTHdQc3dRMkE2WnVfTDVpdTdLSU9seXJXb0hkeTl1RDB6ekdQNEljbkRHTXpYZVZlWEpPbDhTT01hY3FmV2p1MXlxT0lKcDdTUGN1cDh3WVJ6cHQzem5VQ2R1QjJBTjhOWXZISk5jZ0U4R244UGRLaEwtQ1pLcG1XcjVQSWltRXVQZTZDZ0FvdTJXWUp2RUcwQVpPVlpN?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 13:19:00 GMT",
-      "source": "Agência Brasil — Economia",
-      "category": "Economia"
-    },
-    {
       "title": "Quanto custa um Natal a mais? - InfoMoney",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTHJELU9SdjFxVjA3NmQzRHdybFJBYlJSN3g0THd2ZDBxaGZNaWt2b2RCMHVEdEUyNlhUM2RIRUsyS2Y4dTBIWUFvZjJzeFNuTHpOTXhfekNGeUE0aTdYbWhkNHNGN1NZTmQtblhNS1FpNUM1eXFVcmRheUFIRlE2N1JFa0t0cEZmSlhJWnlhcjcxdFXSAZgBQVVfeXFMTXh4Y2h2a2VRWmZGMXE2TklIX25jRTdWYi1zSXBjZk5PalFNbVhTNHF0Z2RUNzllc2VyOEwybVdpUXNwTElpQjlwLVdqcXRUMldqN2tkNHhEYnN1X3JBay1oYk9ob1duWXNjbGRJYnkzZkJXQXNGNE9CUW04VHF4WVFJWGRZMmJSa1p0LWJwMEFxOXIwNXRXWW8?oc=5",
       "pubDate": "Fri, 25 Dec 2026 11:00:00 GMT",
@@ -84,6 +98,20 @@
       "pubDate": "Fri, 25 Dec 2026 10:00:00 GMT",
       "source": "InfoMoney",
       "category": "Mercado"
+    },
+    {
+      "title": "Encontre uma instituição regulada/supervisionada pelo BC - Banco Central do Brasil",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTOC15RXZZYUV3TkoteVdxeUVINFE0M2pjT2t4UHN0Qk5KOW9yOXJybjlxbUt3aDBqWUttOHVudC1aTC1MT3BERXNTR3p1LTdDNEp3SkNNdWs1aXlB?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 08:00:00 GMT",
+      "source": "Banco Central — Focus",
+      "category": "Economia"
+    },
+    {
+      "title": "Pix - Banco Central do Brasil",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jUXJEVHJqN2M4T0xNc0c4U0hGMkdJREkzMU5ESndMRlMtN3Z5Z1l1UEVWcVlCTkJJVVJCekZTY29qSFA2VjI3ck96cUhLRzZRUmZDRmpWWlZ6SGJ0bFE?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 08:00:00 GMT",
+      "source": "Banco Central — Focus",
+      "category": "Economia"
     },
     {
       "title": "Tesouro Selic, Bolsa ou exterior: onde investir R$ 1 mil em 2027? - InfoMoney",
@@ -100,32 +128,25 @@
       "category": "Mercado"
     },
     {
-      "title": "Governo divulga datas de pagamento do Bolsa Família 2027; confira - Agência Brasil",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTGZUMmlXS3dkQ3loYlg2OW1fQk9qUktUMWVxTmctY2NqM2g0Si1rNENtVkJsS2JFdGNrWmt5NEVGWVJOa09QNWJweFpBaExGaDBGcmY5VkRHRXNFUWM0R1J3ODBPVVJjLUQ2dWpxOE50SEZLYXU3V0c2UVNIUXRVMzg2U01YMkhUdWVuV0s0eUNEMDRlSFhTMW92SXZYMTNMbFdEMV95S3hpeTB5MEM4WWV5a1F6LTgzQUtYS1h0Z0duV2c?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 20:38:00 GMT",
-      "source": "Agência Brasil — Economia",
-      "category": "Economia"
-    },
-    {
-      "title": "Plataforma P-79 atinge topo de produção diária de 180 mil barris - Agência Brasil",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa0o4WVRCQ0FyVmZGV1gzcTE4UzVJVFllWHJ0RFRsZ2tFWnRJdmtPUUV5MjQ2Y2FJalEzZDBXYTdtMlowZ0xjVlFZbDV3bzRzRTBEYVJERk9STkdvaXhWdUVrNEZDemhLSG9ZY2UtbS12elJPSHN5SEJaanRkQ0w5VmJWWm5SSGpHcFlJWDZtNWRpMDFKckxNMnpkandiRllJenFGQzhnLVk3V2c4b0pkYk9R?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 20:17:00 GMT",
-      "source": "Agência Brasil — Economia",
-      "category": "Economia"
-    },
-    {
-      "title": "Treasuries: yields ficam mistos com expectativas de aperto monetário pelo Fed em 2027 - InfoMoney",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONmY4T0JOb05sd0pBUE9QbnJqRE5RTGgwM3lqN1FuVEZXRG9wNTNSQ1V1bTB3VE9RQjFuR2h0bEQxMXdISE1QTFFscnNxQUd5a2VudFZVNlU3Umk0NHRVV1U0ZDBESTVOTndYbjB0QmFZUmxrSHhqYVo5UDhCUVA0aDFFdEZMTmVvZEZpR2lkZ2diLUxXMFNKcmlJLWY4OXh5Um5YbGxTQUNMR09qNjdpZHdjZlpyVGc0dXlZME15d2HSAcYBQVVfeXFMTTVvQjcxdnZTc05fSGItM1M1M1pzeFNsZC1Tc3hLN1Ryck9FdnJIQWRuWlhjaElzUGNHM3FzUkV1Q2IwV3BrV2x0dkdJdlZoY2RPYldELV9lbUNJMW9RMFpSSUdmMTZlRUtDc2NFR3VKY0lpcDhodjcyb2Z5cldIdi1FV19DWExXazh3azgyY0NpRWdxMjd4NjIxWi1hN21fUU5rLWowSHRfZ2h6TjlxZUV2Tl9NVjBwUUlBb0ZkcjRtWHctSjh3?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 20:00:00 GMT",
-      "source": "InfoMoney",
-      "category": "Mercado"
-    },
-    {
       "title": "Bancos abrem no dia 25 de dezembro? Veja como fica o Pix no Natal - Exame",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONDlZVXVhN2hGckp0RzlsbWxNOUpkclJLd0EwX09KY0trRDhONFhFUVMtRmU1U0lzZVBRejhBNnFnejhOTktvZUNJU1lDUVQ5Q1k1U0RFQVJ6aE9aM2YyVFlMWFdnaUR1UHRrbnpmbl9ib1hySnBxMGNuMEEzNjZ4RmZlSzNleERxcDRTZUYxRllxN2dwdXZLbF9FVXJmRjI2aHVzVXhZbV9Qdw?oc=5",
       "pubDate": "Thu, 24 Dec 2026 19:50:52 GMT",
       "source": "Exame Invest",
       "category": "Investimentos"
+    },
+    {
+      "title": "Ouro sobe e estende ganhos em sessão com liquidez limitada pelo feriado de Natal - InfoMoney",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOblRGSU1Ic3paeXZuSVcyMnVEVFJjXzVNSDRLMkpJM0NfLVdVVms4UFROaGd0bzlqMTBDNTJHY21BaFI5T2R3SXhpazVnZ0tlOXYtZkJPaHhMNWZmY3NkbURSUmozV0JZelYzajZJaFRDSVl3Rjd0RFJvZlVWaXFURU4tT1A3bkVYWE9PczlGS0w3QTFlVUwyYTFUQlRHalNONVdNZjhWWkV4WFVURDM5NGg4M2NPYVZUM240?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 19:21:49 GMT",
+      "source": "InfoMoney",
+      "category": "Mercado"
+    },
+    {
+      "title": "PF diz que Paulo Guedes ampliou atuação em empresa investigada após restrição da CVM - InfoMoney",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNR2l0TjY3Vk5iU2xnZ29fRFItZFdQYWFmVWd0VGdZcExacFMtOGJsSTNWOU50YU84UmtCMzJCTFg4YVNjNl9zVFN2UmZrd0c5ekZmblJGeExhRjd0cTRlNi1yaWZoMVcyeWduMXE3TE9URFJvbE4yRk5HYnAtLXR4TUxzYXMySHJEMlpDSHpDUWlPbDM3Wng5TzlEUzJ1NFNKb2FYVUVNU19iRS1hR0cxNTQ3WXZHRXJpZ3U1cW130gHDAUFVX3lxTE0wQzVod2NJUWVSM2h4a3JHRnRhT0JYUlo0RXJKX1NrVGNmRnJSb3JUMTdmVzRpUkJfLU9kVmJpQW5DSmRHVGFvTHpnc2UxYk9icEl6TkRBeElSWU9PY2UwM3NKQml1Q2FSLWtPY1p6X05FSnRQaEl3ZlRqTVlhbU9ObHNtQnJIaGwyUTlfVENRU2h0RmZscnNNN2gtWnpIbFVZT2FWRXJVWHdneEtvYVdPTk1YSHhWdzZ2NVYyREd0bVdCMA?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 19:20:12 GMT",
+      "source": "InfoMoney",
+      "category": "Mercado"
     },
     {
       "title": "2026 de choques no mercado deixa Wall Street dividido sobre o que esperar para 2027 - InfoMoney",
@@ -170,16 +191,23 @@
       "category": "Mercado"
     },
     {
-      "title": "Barcos da Previdência fazem mais de 58 mil atendimentos em 2026 - Agência Brasil",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQblhyeVNsNU0yeEI1U0k5NGV5d084R0lySzY1UFFTalBGYTNIR0tJWWh4eG9ocjBfM0xEdGh3bF9fYmttWlRiaVA2UTdwc19zdFpkUGdZeVpDQnMwLUltWG8tTHhZZEk5d0hyWmI5NV9Vc1IwejRaRWVHSDFPSHNMaWZqWkJ5b3FvU0hpWF9nSmhXNzZUNGNoNkpCWUtMMTdPTXp0Ni1mSGhQc0JURTJ4Y1hrcWpnSGFOVXQ1bzJ3?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 17:28:00 GMT",
-      "source": "Agência Brasil — Economia",
-      "category": "Economia"
+      "title": "Celina Leão atribui a Trabuco papel importante na articulação de solução para o BRB - InfoMoney",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcXAwdk5EWjRMaVl6QWt4NDMtSmV2X2g0YVZIdDYxS0hHWkZHYlNFRzRHalF5cUFxMUxWRWdhMmt2c2diQkJtak9CVlBScHRIOUdNSUdEWEZUOVZXOHhGQzJnYi1ySjdwS3NqamwxZFFBNFA5VFNFR2RDTkxKZ3ZuVkNwNGJLbHhtUjVpRTUyY0dtb1N2ZTBPQmVtd2N2ZTNmZ1hJay1FUTV5bzN5bGl0YzJvc1lKT25yQ3JtRNIBwgFBVV95cUxNMElLQnlZSDF2ZFV2RXJvMVhvRHhvWFZIc0toSWtEVFpjVmNybVZRZkdFWl9lOVdfTEhDdmNaRTBzbTB1V3VJcHJRdWh0UEZobUJpd0ZsNjFHYnZMSDhUWDF3d05ldER1SThaU1hONWRmMXZvYjhsSk5oUVZVN3l4c3RvbzB1QzRoQU1TcEdJWk9Cb2xEekxYVXVzNXRBUHZYajQtMnUzRHdndmZEOGNYbUdsQnpYNkJRNXBIMWpmU1g0Zw?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 17:55:23 GMT",
+      "source": "InfoMoney",
+      "category": "Mercado"
     },
     {
       "title": "VALE3: quanto valeriam R$ 10 mil investidos na Vale em janeiro de 2026? - InfoMoney",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbDl3UU5ibVRUbk9VTzZtQVZ1NTY2UVpONXEtejhrME14RzhHNHZZQ2FKVEFuNVdOWWt6bzdCV1l3QmVKejlBQXZxN0lNUFQtcUctLVpEU0p2dk9yRDhEMlM0U2NPOGNfNWRnYklTM3JfWWVIMXdlenU4NGc4OC1QTmRuSHFxM19jaGZJT3ZiMTladkhadmxBRjVQSGVURXFRYkliQl80VWh3Q0XSAbABQVVfeXFMTW5TYm9GN1EzWUJVUUlkQ295bmNoRnJOMDFhbWVMamdiR1UxUlctRUFnTFJzSTZxZWlRUFVtRXdvS2hUckFvOU5TUVYzb0d1bEkxSXQ0TE80S1hFM1hoWEtrbHNoSHVVS2xLa1BHd252bHNTOWdzeWlscmlScUsxX2RwNlZLbWhXTF9ZTUVfTUtnQUFiaUd2TjVTSldtR0YtOW9ldTlZWDRzOURfeWJvVEk?oc=5",
       "pubDate": "Thu, 24 Dec 2026 17:00:00 GMT",
+      "source": "InfoMoney",
+      "category": "Mercado"
+    },
+    {
+      "title": "Celina Leão: empresa para socorrer BRB será criada por decreto até fim de dezembro - InfoMoney",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTHVLSWlKR0pxdk9lX1pJQm5YdGNyUkd4S3hsX3lMUGM2aG85cVp4ekJacVB5X0Fuc2dXa2w0dndzakIzTUhfVVdRaHFBWVlvcmJMZ0I0Q3A4SjVUR0Q3NTMxRklPRElXa2oxQ243ZFBNNFJCUzQ2NTZReHJOMTgyTTRMTmUzczdMTUVKczFRYW5kdENqdm9YN1M5TkdueVZJeXQ5WlVwUjlBamhhOV9SSjAxVEpPQjhlQzBhMNIBwgFBVV95cUxPdGhkRF9ocE5vVW16dUxNdlFjcWwyb0QyU0FRTnFqaXF5clVzRjVHX3Vvd3Mzb0o1cnlMeHpDNGZNSDE5S1NKMzBpRlVTWm1abWg2X1ZpdmhLcWtHcVBTVV9vRVZ2TEVWRmwycUJMZmFpWGI1c0pZQ2Jtc1REM2F1YWdfbEJqTUIzSnVDTkJPTEtEeVh2NmRQNkhVV01xWjFvckhTOEJBOXlYOE9lQ3d2VDlBVDZsVXpsV1RBWlFlZzNqUQ?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 16:07:18 GMT",
       "source": "InfoMoney",
       "category": "Mercado"
     },
@@ -196,13 +224,6 @@
       "pubDate": "Thu, 24 Dec 2026 15:41:52 GMT",
       "source": "InfoMoney",
       "category": "Mercado"
-    },
-    {
-      "title": "Decreto que fixa salário mínimo em R$ 1.743 é publicado - Agência Brasil",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbEpVam9yQ0VIM3dDbG9meVFaOWJkTzlDeUhKbnN6OHRaVXFCSHl0cnlwU2ZleVE5a3hUemMycW5kbWxISTRadm9RTjlJOTR4czUzb3hkY01CWDVHSHMwMkw4LWptLVlXQm1mR2RlbWtMRlNfVFV6Sm94elE1XzRVV2dqaGNQTUxBa0I5ZmREUWlUZmp0NHFkSmlMRW5OZjBjWkJYTXBtc3h1S0R3eXVmWA?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 15:06:00 GMT",
-      "source": "Agência Brasil — Economia",
-      "category": "Economia"
     },
     {
       "title": "Salário mínimo em 2027: Lula assina decreto que fixa o valor em R$ 1.743. Entenda - InvestNews",
@@ -261,32 +282,18 @@
       "category": "Investimentos"
     },
     {
+      "title": "BoJ: avanço da IA será decisivo para definir momento e ritmo da política monetária - InfoMoney",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVlBQbWtIU3VlRTE5SzBoZkRhWTZpMGpsZjE1TGxsbGlHX1Q2SW1SeXM3d3hVOGlSY2dyOFpnMHdGQV9PS29KZm5ZNnVIUFJQN2tYdnJUMVU1UWoyUkpoTlY3SFNjV2hDUkZRWWFhV21YNl9KREo2R2s0bW4zdDE5RWJDSF85RkthLXdpT2k2WWZLcHVFV3NYbmxJNldXdU5wWEhYVlZLeUItdkJGMTUyVG5DdTdxTUJsYTkwRtIBwgFBVV95cUxPVGFpeFMzRzJGYXFNWWpRUGFwTFBxRlZyMW9OQUljQzVvYnB5SlV0Ul9zdE5XOTNzMmd3bHVMYmFleDJzQWpsZnZEc3ZCcloweXdEVjJGVjNxQnNXNUpHU2lQX0xLSHJZOEEtTmZtY05POTd5bVk0UWFjY1oxQm1BOUl1YlE1aURsTGRJNEtYX29PdVgwNHBoMTRmdzZQOWRUUFFyQTVCOHJJS055WGwzZWxzWEhrOVNUOFRHSm9GTmtkQQ?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 12:29:48 GMT",
+      "source": "InfoMoney",
+      "category": "Mercado"
+    },
+    {
       "title": "S&P 500 caminha para 2ª semana seguida de ganhos com recuperação de ações de IA - InfoMoney",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMzRaYlV0dlE5b0hmYmJRVDhBUXZmMGxmU1VPNXpZb1dwX25LQjZZQWxzM1RkS25hMFpuYm1OVmFfSERrbTM0MDJEMHVhLW9taTB0RmVfYjEyV0Q0U2ZQUWg4eEl1dEFMYzVuUzg5WjBWTGk1aTBBUm5sdDVHVmVjLTVIRGpIS2hnV2luQW1fUW12Sy0wMzdQTDBlSGU1X0tqd3V4a2JHZTEwRW1mc29IYjcycUNobTjSAbwBQVVfeXFMUHRtT3BkOUJkSFdfczhHMHUyT0hTeVA0bUE0OV9ER1NYcERpcDNod0VobVFZZEFCdlA2cHNUV2JTZDJJbTZTWDlWTG0tY0RlSzh4UU9TaWgyeUgyQ0xyem03ZVBkcXVaeXhHODJtdGVWYW9TUVBaSFNfY05BeTZfd0tWR19QSzlSOGd6MG5kVzlmcm8wb1R6T09GOFVpaUFKREQtbzZRRzN5Y09BOVFCZkk1cTFjbHFtSW13ZG0?oc=5",
       "pubDate": "Thu, 24 Dec 2026 12:14:46 GMT",
       "source": "InfoMoney",
       "category": "Mercado"
-    },
-    {
-      "title": "Com bandeira tarifária verde, energia não terá custo extra em janeiro - Agência Brasil",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMVl1SXF5VHdUcXJtd0JNNUIySlJFdE9xQndaRHJndDMyNElsM3NUaklRTlAxUGNUWDFFT0hvWUVrYWxBMDVvOXhZVE1OdjZHQlNXWlo1V2JGQS1oRTJVRzBXVl9acnROSmhfU293dU16ZHQ1dWszTU53T2doUGl0ZU56QXZUaGFFOTF0MG1qUDZtWWZIZHJXbDd5dzh1NkRnOXFHZUFqY2M0UVNRREhNaVV0dEF2Smx6NlB3VjZaMDRvZWFi?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 00:56:00 GMT",
-      "source": "Agência Brasil — Economia",
-      "category": "Economia"
-    },
-    {
-      "title": "Expert Trader XP 2027 vem aí: relembre 10 momentos marcantes da primeira edição - InfoMoney",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOHgwdXJ4X2MwbkpfbTY1YXZtaVBxMmtSOXRPSG1CdVZaVC1MT3ZOdWNwcmdtZkFyYVNaWEJEX2lHTmdMcVJoR0pyc0VkakVuSHBvMzFQYmZrRE9rQThiTUI2WVNEazZPTlhFRU5YRnJnSXF0OEhTMjVHZG1zejhlM2oyaUw0blUyLVHSAY8BQVVfeXFMTm50ekJjY2dnS0pmTkhoWDJSQ2pLd2RtNlg4UFFocUhFSUZGRHVtbzdMU2xLSnFQU1U2ZWFQZFROMDRENUFraWQtZ1B3bnpkS2lPbjQ5YXFkdEloOTJkay1XczJtaENGVXRGQ3JoenNKUkpxY0hoZkQyUENLZDE2T3FoZDRfbzhaY0JNNjhWdWM?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 00:45:30 GMT",
-      "source": "InfoMoney",
-      "category": "Mercado"
-    },
-    {
-      "title": "Dólar cai para R$ 5,64 após confirmação de equipe econômica - Agência Brasil",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcU1yTTNVSmtUR0JMMnlybEN6OEZDNFZ0V3hoLXUwSE1UV2VZbUtZeU05cTFjVU5ycV8zU0hPQmZUd1BYMjRrcVRjTW5hLTFBZkFNVExmWVVDV3hOc0VqOGZzbWM3MjhQTHhkNDRqMU5RSWd3cVZxd1hBd1U2LXllRVE0cmx5RWdrZTJ3ZVg5QTIxdXZuWVpNdjRGRlhfRVN3ZmJReWhiV0Q4UUY3dWxaOFRSd3NSZw?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 23:13:00 GMT",
-      "source": "Agência Brasil — Economia",
-      "category": "Economia"
     },
     {
       "title": "Wall Street fecha em alta e Nasdaq avança 1% com dado de inflação e queda do petróleo - InfoMoney",
@@ -310,18 +317,18 @@
       "category": "Mercado"
     },
     {
+      "title": "PRIO e Brava caem com baixa do petróleo, mas longe das mínimas; Petrobras sobe - InfoMoney",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNXlURDBDclFaVVVMQlduRzY0QkRINFRER29qd2p2MFFJNmpiVWZWTk53WlpwNlhxLUxlRldDYzJ3c3dVSG9KRE5YQWdPaFcydzlOdGtxSnlUOFF3WVN4NjZKUE9HUHRxZWtRb2V4TDdtajg0YlJpbjVPYnhhRWpNc1E2TXFVSHF0MURzQkJOcEJnbUpwZXdQMmtTNHBYdHhwN3FSR25Udm11QzBi0gGyAUFVX3lxTFA2N29xWDN5ZFdzM0JMR2dOVUhkaG13UFpBQnNIZy00UWVDZWNJeFlLeGxuUTRqeHNUbHU4U2pxZV9PdC1saUVBdHNab3R1TDIyUzZwbFowUnpUN1RleHBnNU9LQkZPYVhMSEpXRUVpSmNKTmxsZVJrLVVSaTFPQkJtcDQ2ZFZwU2M2UmF4b2ZyeE5KVnBZd2NRcmczamhSa21hMHNXbFNWd05qRlh4bjg5MkE?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 21:32:55 GMT",
+      "source": "InfoMoney",
+      "category": "Mercado"
+    },
+    {
       "title": "Ibovespa sobe após anúncio de membros da equipe econômica e avança 1,2% na semana - InfoMoney",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWXdEVmdZUHpGUHdYdXZIZkduQXhzalhtWG13NU1PcDg4WG1xaU5WVFZCY1ROclVrelV4ZTJhQV9wYW5yVjgtTU55aWFycjV1Qk5icUZ4am9tUmtLZDlqODlXU25QMDF3QllRa21BMEZCYjk0Z090U1V6TDhYbElZb1A0TmktZS1PWTk1Vk1RQWlIdW5PNGplNF9FRUx3OHFFYVYxejhpN01GdEJCUVN5WlJjZ3lkeU9DMWJSWGVTT3bSAcYBQVVfeXFMTTdzdUtBaHFPWGNfTFdDVW1ESll1UEtsZzZ3a211eTRMVWlnd0RJdHp1UFloWWZPOURSb3BjWF9IV3VNOEtYUWJKT3prM1Fwa3hXX3IyeE42cFpKOTFSdWEyLUplZHV3a19kRXprc0k3b2UyM0h1b203NDB6djJ6MG9mMWxGd0ZuelNMZU1ZYkxVZWV6VDY2ZUNwdjgyZVplbkZ2Q0poam4xd3VIX1pwdU1fVk5RUkZORTVhZlhyM0kzc2MyQXB3?oc=5",
       "pubDate": "Wed, 23 Dec 2026 21:18:20 GMT",
       "source": "InfoMoney",
       "category": "Mercado"
-    },
-    {
-      "title": "Receita apreende produtos com indícios de irregularidades no Rio - Agência Brasil",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaTBSWTVRVTNaM0dWa0ZRM2pkQnR2N1kzMkQ4dTJIWFc1VU9IS0hZNTFhRGJXelZRQmh2dmlMenA0OWEwSnlMdE9oQXI1b0ZYLTBKMnZJdHpBWUIzc0dkS0xlYkxid1V3aEF1QWZyVENUN2otVnh5UjZHNVBtZ2NDS3pyQlVYNl9hNW5qQ0NRd25qWDdaSEQ5ZDZtMUFOVzljaHgzS3BmNU5TZXYzWmFILWZWS1g4YjQxcWhDbFZOUQ?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 21:06:00 GMT",
-      "source": "Agência Brasil — Economia",
-      "category": "Economia"
     },
     {
       "title": "Dólar hoje fecha em leve queda após dados de inflação e anúncio de equipe econômica - InfoMoney",
@@ -366,20 +373,6 @@
       "category": "Mercado"
     },
     {
-      "title": "Trabuco anuncia equipe econômica do Ministério da Fazenda - Agência Brasil",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdldBSHFpM09BbnIxTlhTVzRreVVtNmxJaGMzTWJUTVNVdzAwVnE2Yk9yZTlneEVOaHRtd0ZrMFQyWVdZMkhJUEdGVDZzdTk5TlRXRHRpcUJlTWRoZUxvUnV4aVFhRDVRR3dfenU5eTdYQ2g2ZWtWUWVPV0I0VHVtcEpYc1dDcjJ6RzRaYXBRcy1YWGhjeHlaOVJHcTgwU3RheVNKVUt0bGxPWnRTcG0xWGN3QjhpUQ?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 18:22:00 GMT",
-      "source": "Agência Brasil — Economia",
-      "category": "Economia"
-    },
-    {
-      "title": "Quanto renderam R$ 10 mil investidos na Petrobras em janeiro de 2026? - InfoMoney",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObzhrNDBoUXpQM2lYcGpGN0lLcDQyU2U3ZDg1N0xmemFjMm5CMmpmUUdHd1JzM2dkY0ZzaTYxclBJZFJLWEJCbGdET1Z0dkNaRzg4RWlGdUdUYVlRcDZGdkhZQUZLdTFBYldRcjFYNVQwbzJhbHVFLXEwd2JZMTNrU2xyemcxbmNHNUZyVl9ZcTgwTmxIYUwzQWdQV05vU0V4djJaaUc3WjlDT3RyVDFwWkFIcVBZTDRzYUHSAb8BQVVfeXFMUGV0S2lYSGtRLWctYmVmMTA1QnQ4UDZpWXVibnJjd2l1cFBoV3NTeXM4aUtGX2c1bjMxQWs1Y09qYi1XeDd5WFl5OFBiVHpRX3dXSFBIdS0yQXFEMmJtcXU1MmdydFZpY2pwWWQ2U0lWZkJiSVFOazZISFlPeTJvNi1FVnQ5a3paLWRncGRDaWlieE9HZGVzZkloUnp3RjNRSWp3ZzlJbHFnY05rX0RWZTZLQ0ZUbWpOSjBVd3NOeDg?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 18:00:00 GMT",
-      "source": "InfoMoney",
-      "category": "Mercado"
-    },
-    {
       "title": "Dívida em alta e economia mais fraca: os desafios da equipe econômica de Lula 4 - InfoMoney",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcnJxckh4TUVUUU1DTVF4ak5HVGlMY3VVc3V6RUpnVTFad0V3N0NIdUdvWTV5QmtieG9BSlJXTFktYjFETUlpemRTZ0tYdDc4bFhmS1EzbEk2eXBmSkRPeUVOVVhqN3RNNzdFaWZ2bnI5OEd4dGR3NXFtcTVGSzJJMVhSOElrTUxTQ2FBNEQtSFR5MDhDSkdqRENQRVFvTFZoaDVJWHpqSjl6aE5iVjRuWlhaWmprYkhD0gG-AUFVX3lxTFBISWllVDFudEw2TllZblN1R0pxOGFTdEJPY2Rjd2Jla0hHMnRKWDNYNTVuWG9sd3dIUWd5UEdJQkdUV1hNRktCXzlZWnQ5d2tqNHFLXzAzY05lZ1hnMk9NTFRFWmNFNERCNlJUQUlJdUdmdjBqS0tEYnZwOHpBOGpsQ0VFc3U2b19pMy0zR3B6cHdCYWl6V1prNmRMUGlFeEdwYWoxTXlKaE9KNEs2TVdHLUg0YUZDREprU2FOeVE?oc=5",
       "pubDate": "Wed, 23 Dec 2026 17:37:15 GMT",
@@ -401,6 +394,13 @@
       "category": "Mercado"
     },
     {
+      "title": "Trabuco confirma Felipe Salto, Samuel Pessôa e Laura Carvalho na equipe da Fazenda - InfoMoney",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeVNmY3JrSW9qYTZQZ3B0akhqcGU1M3E4NlB4N0NnTjBjdnBCLTJRUkVSbFhhQkk5LXF5cUFVOXRPeXB1TEl4SU1ZcHBOSm5xeE81RXlJcmQ3MUljaFdrOGZJVzNKV0ladXJIQkdqVzFfZmRhWk5kZFR6X1Q5cHlNck5wLXd3b1dXWDFYdTBITzdvS3FwOExXekk4ZC04YlowaDFRVlc3MHhKdDR3dTJnbWFPdXNSeUZjYUpUatIBwgFBVV95cUxPVGNRcjZIMWdRWFpaVEtZLTFfVGlPaUF1eVVJemJuTGRfWEdYWEwtbklvbVp5X3B0bENXNGFwb0xzSnJ4QV9QeUFVQlpHMC1RVVM3ZXBURnhIaVI4WEdLRnprX3V3dWdNbTJfZHB5ZXdKQV9Ba1RtNVRWN3IwcFdpZVhidzFJckxNaGFmNHpDNzBndzkzZG1ULXlwN29TeUsyZTBneU4zWFprNGZiVFpMUXE2SGozNkZfdGZUTFl3WXp5QQ?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 16:20:50 GMT",
+      "source": "InfoMoney",
+      "category": "Mercado"
+    },
+    {
       "title": "UBS vê cenário difícil para Bolsa brasileira em 2027 e prefere ativos globais - InfoMoney",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRjBtTEg3X1VxdHlpdGoxaHJwYVEySVhSUnc5YXE4RlNaUHp2ZWhUU0ZPdUZPUmlHQnNPVTVCR2dZbW4yTHgtOHpkQjhlVDAydXpRVmthMDlnaDNab2NpV3Fzc3dRVDdaQU9ibDNXay1hWHJoMTZTQ0RmRS15bktfLTNwRFB1V0tTSlJrck5jMmtBQWxvU2R3Q0Y4M0x1eDNqTzhkMzdpS3VEcHpZcVR6WnFmOTBpZ3fSAbwBQVVfeXFMUFVVSUw4WWFIQVBTdkRlb0QwbjlUWXhyQndEVTgxSTNyREpIYWZEM2NZV3BKUUxfUlA1Q25neVJOajdCN0hhT281QWh5QVEtUjNualhCNWFCY0dIQWxVLUhqeUgwZmFITFdPMkdHS2pGQU0tOHBGd0YxRFV6UnBCVHFNUmMzRUhHNVZNaEdLRkozTzdBb2VVWjFiZ2NFUGJyQ3FPdm42WjM1RW84X3hZaEVIOEpYaDVhbkt3YzI?oc=5",
       "pubDate": "Wed, 23 Dec 2026 16:15:00 GMT",
@@ -408,16 +408,16 @@
       "category": "Mercado"
     },
     {
+      "title": "Inflação persistente nos EUA mantém o Fed no caminho para aumentos dos juros em 2027 - InfoMoney",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPR1hCLXpiZ3Y5MkZxZHVjY0pOZXRkWnl0aXVHbzFKRnNwZ0VWR1N1WTB0ZXdQelFpUVBiN2RRNHpqQXpDVGtUMTlfNS03MWFGajFRTl9ubVJrbU5vaFZtNnhxWlJJSnk2elZkZFNvT3FZLV9sNEZveWZBM1QyX3hGYURtUGVabkVmNXU3Vk00NHBoZTZlY2hLdzNTU2hjTWljVWlJM1UxVDBuUlhXN21WbU12Sk1XbW1PcUZwQlFoQWnSAcYBQVVfeXFMTzJxM2pCUzB6eHdaWlR1YlhzU0NYZ3NxZFRjMkdnX2gzUGRraEN1Qy1idkQ3X3ZjRnhwVzRWcHdjR0FQSmsyNVFKS2RMeWw2RGdhZEtGVTVpNWdPQjJoVzZ4MHVsQVN6dlN2ZXpTNTdPUnZ0cFhQcmZydnJxbEFBWVNja25zeDRmYUl4eVNzNXZFSnRnM1Myc3pIaXgzRGZCdlN6eTJ1Q0IwM3c1aTFLVi1aTjk0MWtPdkIzSlRERWFuUHNLSmJB?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 16:01:16 GMT",
+      "source": "InfoMoney",
+      "category": "Mercado"
+    },
+    {
       "title": "Calendário Bolsa Família 2027: veja as datas de pagamento mês a mês - Exame",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcmNneXpHS1BkMi02WWFSaWdBeWRIM2xrVHp3a2FWMkg3Sl96T3ZWNExqdkYtdlJwUzdmWlFOcWJIdzdreDJSREFEWlRsNzlEamh6Zy1qLWh2cUt0WU4tWUdqNjdWcFdRUFE5TU1pM2p5RUpjbVlydkJRZmZLR1VDNjhmOXA5VWxrRUFGb1E4UVJqc3JVQ3luQW9laDRzUmpBd2FqYVhCdER1dkZ3?oc=5",
       "pubDate": "Wed, 23 Dec 2026 15:55:54 GMT",
-      "source": "Exame Invest",
-      "category": "Investimentos"
-    },
-    {
-      "title": "Petróleo pode cair em 2027 — mas isso não significa combustível mais barato - Exame",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYVZrWXA3aVFhb0FDZFlMUW01R2ZMSTFDRmY2QXYxVVd0Sl9pSUlXRzNuTDlSWXlHQnVuZVc5MTlaNFc5Q0RkZ2hobUYtVmVIZHFaOHI5dVZ1aS1iNUMtdXlqekVwMGh1OFpwSGhNN2o5dUZHcE03UC1QY0JTdzUtVEZVOUJ6R05LRXJKOVpNUVN4YXlWTWxjVHlORTF0NUlnSTFrT21pb2M4LUFC?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 14:50:04 GMT",
       "source": "Exame Invest",
       "category": "Investimentos"
     }
